@@ -122,7 +122,7 @@ const Footer = () => {
                   href="mailto:contacto@jlcgrupoconsultor.com"
                   className="text-primary-foreground/70 hover:text-accent transition-colors"
                 >
-                  contacto@jlcgrupoconsultor.com
+                  contacto@jlcgrupoconsultor.com.co
                 </a>
               </li>
             </ul>
