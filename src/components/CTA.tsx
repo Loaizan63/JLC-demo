@@ -39,7 +39,7 @@ const CTA = () => {
               className="bg-primary-foreground/10 border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/20 backdrop-blur-sm font-semibold text-lg"
               asChild
             >
-              <a href="tel:+525512345678">
+              <a href="tel:+573013603652">
                 <Phone className="mr-2 w-5 h-5" />
                 Llámanos
               </a>
@@ -50,11 +50,11 @@ const CTA = () => {
           <div className="flex flex-col sm:flex-row gap-6 justify-center text-primary-foreground/80">
             <div className="flex items-center justify-center gap-2">
               <Phone className="w-5 h-5" />
-              <span className="font-medium">+52 55 1234 5678</span>
+              <span className="font-medium">+57 301 360 3652</span>
             </div>
             <div className="flex items-center justify-center gap-2">
               <Mail className="w-5 h-5" />
-              <span className="font-medium">contacto@jlcgrupo.com</span>
+              <span className="font-medium">contacto@jlcgrupoconsultor.com.co</span>
             </div>
           </div>
         </div>

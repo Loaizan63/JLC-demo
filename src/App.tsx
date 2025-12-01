@@ -13,7 +13,8 @@ const App = () => (
     <TooltipProvider>
       <Toaster />
       <Sonner />
-      <BrowserRouter basename="/demo/68fa65b9-a704-8325-bbff-6c6ef30a742d">
+      {/* Use Vite's BASE_URL (set by `base` in vite.config) to avoid hardcoded mismatch */}
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <Routes>
           <Route path="/" element={<Index />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}

@@ -45,22 +45,22 @@ const Contact = () => {
     {
       icon: MapPin,
       title: 'Ubicación',
-      content: 'Ciudad de México, CDMX',
+      content: 'Cali, Colombia',
     },
     {
       icon: Phone,
       title: 'Teléfono',
-      content: '+52 55 1234 5678',
+      content: '+57 301 360 3652',
     },
     {
       icon: Mail,
       title: 'Email',
-      content: 'contacto@jlcgrupo.com',
+      content: 'contacto@jlcgrupoconsultor.com.co',
     },
     {
       icon: Clock,
       title: 'Horario',
-      content: 'Lun - Vie: 9:00 - 18:00',
+      content: 'Lun - Vie: 9:00 Am - 5:00 Pm',
     },
   ];
 

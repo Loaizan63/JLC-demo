@@ -27,7 +27,7 @@ const Hero = () => {
         <div className="max-w-3xl">
           <div className="inline-block mb-6 px-4 py-2 bg-accent/20 backdrop-blur-sm rounded-full border border-accent/30">
             <span className="text-accent font-medium text-sm">
-              ✨ Más de 10 años de experiencia
+              ✨ Más de 5 años de experiencia
             </span>
           </div>
 

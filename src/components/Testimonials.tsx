@@ -59,17 +59,6 @@ const Testimonials = () => {
                   "{testimonial.text}"
                 </p>
 
-                <div className="border-t border-border pt-4">
-                  <div className="font-semibold text-primary">
-                    {testimonial.name}
-                  </div>
-                  <div className="text-sm text-muted-foreground">
-                    {testimonial.position}
-                  </div>
-                  <div className="text-sm text-accent font-medium">
-                    {testimonial.company}
-                  </div>
-                </div>
               </CardContent>
             </Card>
           ))}

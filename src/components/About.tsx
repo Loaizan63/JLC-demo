@@ -2,8 +2,8 @@ import { Award, Users, TrendingUp, Shield } from 'lucide-react';
 
 const About = () => {
   const stats = [
-    { icon: Award, value: '10+', label: 'Años de experiencia' },
-    { icon: Users, value: '200+', label: 'Clientes satisfechos' },
+    { icon: Award, value: '5+', label: 'Años de experiencia' },
+    { icon: Users, value: '20+', label: 'Clientes satisfechos' },
     { icon: TrendingUp, value: '98%', label: 'Tasa de éxito' },
     { icon: Shield, value: '100%', label: 'Confidencialidad' },
   ];
@@ -30,7 +30,7 @@ const About = () => {
             <div className="absolute bottom-0 left-0 w-64 h-64 bg-accent/10 rounded-full blur-3xl" />
             <blockquote className="relative z-10">
               <p className="text-2xl sm:text-3xl font-semibold text-primary-foreground leading-relaxed">
-                "Más de 10 años apoyando empresas con soluciones contables y financieras personalizadas."
+                "Más de 5 años apoyando empresas con soluciones contables y financieras personalizadas."
               </p>
             </blockquote>
           </div>

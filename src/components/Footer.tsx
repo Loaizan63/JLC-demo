@@ -27,15 +27,13 @@ const Footer = () => {
           {/* Company Info */}
           <div>
             <div className="flex items-center space-x-2 mb-4">
-              <div className="w-10 h-10 bg-accent rounded-lg flex items-center justify-center">
-                <span className="text-accent-foreground font-bold text-xl">JLC</span>
-              </div>
+
               <div>
                 <div className="font-bold text-lg">JLC Grupo Consultor</div>
               </div>
             </div>
             <p className="text-primary-foreground/80 text-sm leading-relaxed mb-4">
-              Tu aliado estratégico en contabilidad y finanzas. Soluciones integrales para el crecimiento de tu empresa.
+              Asesorias contables y financieras
             </p>
             <div className="flex space-x-3">
               <a
@@ -106,25 +104,25 @@ const Footer = () => {
               <li className="flex items-start space-x-3 text-sm">
                 <MapPin className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
                 <span className="text-primary-foreground/70">
-                  Ciudad de México, CDMX
+                  Cali, Colombia
                 </span>
               </li>
               <li className="flex items-center space-x-3 text-sm">
                 <Phone className="w-5 h-5 text-accent flex-shrink-0" />
                 <a
-                  href="tel:+525512345678"
+                  href="tel:+573013603652"
                   className="text-primary-foreground/70 hover:text-accent transition-colors"
                 >
-                  +52 55 1234 5678
+                  +57 301 360 3652
                 </a>
               </li>
               <li className="flex items-center space-x-3 text-sm">
                 <Mail className="w-5 h-5 text-accent flex-shrink-0" />
                 <a
-                  href="mailto:contacto@jlcgrupo.com"
+                  href="mailto:contacto@jlcgrupoconsultor.com"
                   className="text-primary-foreground/70 hover:text-accent transition-colors"
                 >
-                  contacto@jlcgrupo.com
+                  contacto@jlcgrupoconsultor.com
                 </a>
               </li>
             </ul>
@@ -137,7 +135,7 @@ const Footer = () => {
             <p className="text-primary-foreground/60 text-sm text-center sm:text-left">
               © {currentYear} JLC Grupo Consultor. Todos los derechos reservados.
             </p>
-            <div className="flex space-x-6 text-sm">
+            <div className="flex items-center gap-6 text-sm">
               <a
                 href="#"
                 className="text-primary-foreground/60 hover:text-accent transition-colors"
@@ -149,6 +147,20 @@ const Footer = () => {
                 className="text-primary-foreground/60 hover:text-accent transition-colors"
               >
                 Términos de Uso
+              </a>
+              <a
+                href="https://xendigital.co"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 group"
+                aria-label="Diseñado por Xen Digital"
+              >
+                <img
+                  src="https://xendigital.co/assets/disegned.png"
+                  alt="Diseñado por Xen"
+                  className="h-6 w-auto opacity-80 group-hover:opacity-100 transition-opacity"
+                  loading="lazy"
+                />
               </a>
             </div>
           </div>
