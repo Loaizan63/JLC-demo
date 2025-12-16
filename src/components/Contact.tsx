@@ -55,7 +55,7 @@ const Contact = () => {
     {
       icon: Mail,
       title: 'Email',
-      content: 'contacto@jlcgrupoconsultor.com.co',
+      content: 'info@jlcgrupoconsultor.com.co',
     },
     {
       icon: Clock,
@@ -125,7 +125,7 @@ const Contact = () => {
                 <ul className="space-y-2 text-primary-foreground/90">
                   <li className="flex items-start">
                     <span className="mr-2">✓</span>
-                    <span>Más de 10 años de experiencia</span>
+                    <span>Más de 5 años de experiencia</span>
                   </li>
                   <li className="flex items-start">
                     <span className="mr-2">✓</span>

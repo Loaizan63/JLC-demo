@@ -5,6 +5,8 @@ import { componentTagger } from "lovable-tagger";
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
+  // Set base to the demo subpath in production so built assets use the correct URLs
+  base: '/',
   server: {
     host: "::",
     port: 1674,
