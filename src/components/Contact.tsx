@@ -55,7 +55,7 @@ const Contact = () => {
     {
       icon: Mail,
       title: 'Email',
-      content: 'contacto@jlcgrupoconsultor.com.co',
+      content: 'info@jlcgrupoconsultor.com.co',
     },
     {
       icon: Clock,
@@ -78,79 +78,14 @@ const Contact = () => {
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
           {/* Contact Form */}
-          <Card className="shadow-lg">
-            <CardHeader>
-              <CardTitle className="text-2xl text-primary">
-                Envíanos un mensaje
-              </CardTitle>
-            </CardHeader>
-            <CardContent>
-              <form onSubmit={handleSubmit} className="space-y-4">
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <div>
-                    <Input
-                      name="name"
-                      placeholder="Nombre completo"
-                      value={formData.name}
-                      onChange={handleChange}
-                      required
-                      className="bg-background"
-                    />
-                  </div>
-                  <div>
-                    <Input
-                      name="email"
-                      type="email"
-                      placeholder="Correo electrónico"
-                      value={formData.email}
-                      onChange={handleChange}
-                      required
-                      className="bg-background"
-                    />
-                  </div>
-                </div>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <div>
-                    <Input
-                      name="phone"
-                      type="tel"
-                      placeholder="Teléfono"
-                      value={formData.phone}
-                      onChange={handleChange}
-                      required
-                      className="bg-background"
-                    />
-                  </div>
-                  <div>
-                    <Input
-                      name="company"
-                      placeholder="Empresa"
-                      value={formData.company}
-                      onChange={handleChange}
-                      className="bg-background"
-                    />
-                  </div>
-                </div>
-                <div>
-                  <Textarea
-                    name="message"
-                    placeholder="Cuéntanos cómo podemos ayudarte..."
-                    value={formData.message}
-                    onChange={handleChange}
-                    required
-                    rows={5}
-                    className="bg-background resize-none"
-                  />
-                </div>
-                <Button
-                  type="submit"
-                  className="w-full bg-accent hover:bg-accent/90 text-accent-foreground font-semibold"
-                >
-                  Enviar mensaje
-                </Button>
-              </form>
-            </CardContent>
-          </Card>
+          
+              <iframe
+                src="https://n8n.xendigital.cloud/form/jlc"
+                className="w-full h-[600px] border-0 rounded-lg shadow-lg"
+                title="Formulario de Contacto"
+              ></iframe>
+          
+          
 
           {/* Contact Information */}
           <div className="space-y-6">
@@ -190,7 +125,7 @@ const Contact = () => {
                 <ul className="space-y-2 text-primary-foreground/90">
                   <li className="flex items-start">
                     <span className="mr-2">✓</span>
-                    <span>Más de 10 años de experiencia</span>
+                    <span>Más de 5 años de experiencia</span>
                   </li>
                   <li className="flex items-start">
                     <span className="mr-2">✓</span>
