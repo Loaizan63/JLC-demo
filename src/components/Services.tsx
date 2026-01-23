@@ -5,7 +5,7 @@ const Services = () => {
   const services = [
     {
       icon: Calculator,
-      title: 'Contaduría empresarial',
+      title: 'Outsourcing Contable',
       description: 'Llevamos la contabilidad completa de tu empresa con precisión y cumplimiento normativo.',
     },
     {
