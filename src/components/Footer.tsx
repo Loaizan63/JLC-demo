@@ -5,7 +5,7 @@ const Footer = () => {
 
   const footerLinks = {
     servicios: [
-      'Outsourcing Empresarial',
+      'Outsourcing Contable',
       'Asesoría tributaria',
       'Planeación financiera',
       'Nómina y cumplimiento',
